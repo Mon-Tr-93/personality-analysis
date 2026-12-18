@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Personality Analysis</title>
+  <meta name="description" content="Personality Analysis helps you understand personality traits, types and personal growth.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Personality Analysis logo" width="40" height="40"><span>Personality Analysis</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Personality Analysis</h1>
+          <p>Discover your personality traits, understand how you think and relate to others, and take steps toward personal growth.</p>
+          <a class="btn" href="#quiz">Try the quick quiz</a>
+        </div>
+        <img src="images/hero.jpg" alt="Illustration of a head silhouette on a purple background" width="1200" height="600">
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2>Highlights</h2>
+        <div class="cards">
+          <article class="card"><img src="images/traits.jpg" alt="Illustration of a bar chart" width="600" height="400"><div class="card-body"><h3>Personality traits</h3><p>Learn the main traits such as openness, conscientiousness and extraversion.</p></div></article>
+          <article class="card"><img src="images/types.jpg" alt="Illustration of overlapping circles" width="600" height="400"><div class="card-body"><h3>Personality types</h3><p>Explore common frameworks used to describe how people differ.</p></div></article>
+          <article class="card"><img src="images/growth.jpg" alt="Illustration of three people" width="600" height="400"><div class="card-body"><h3>Growth and teamwork</h3><p>Use self-awareness to communicate better and work well with others.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section alt" id="services">
+      <div class="container">
+        <h2>Our services</h2>
+        <ul class="values">
+          <li>Short self-assessment quizzes</li>
+          <li>Articles explaining traits and types</li>
+          <li>Tips for communication and personal growth</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="container">
+        <h2>Quick personality quiz</h2>
+        <form id="quiz-form" class="quiz">
+          <fieldset><legend>1. At a social event, you usually:</legend><div class="opt"><input type="radio" id="q10" name="q1" value="e"><label for="q10">Talk to many people</label></div><div class="opt"><input type="radio" id="q11" name="q1" value="i"><label for="q11">Talk to a few close friends</label></div></fieldset><fieldset><legend>2. When planning a project, you prefer to:</legend><div class="opt"><input type="radio" id="q20" name="q2" value="p"><label for="q20">Make a clear plan first</label></div><div class="opt"><input type="radio" id="q21" name="q2" value="a"><label for="q21">Adapt as you go</label></div></fieldset><fieldset><legend>3. When deciding, you rely more on:</legend><div class="opt"><input type="radio" id="q30" name="q3" value="l"><label for="q30">Logic and facts</label></div><div class="opt"><input type="radio" id="q31" name="q3" value="f"><label for="q31">Feelings and values</label></div></fieldset>
+          <button class="btn" type="submit">Show my result</button>
+          <p id="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+        <p class="note">This quiz is a simple educational demo, not a scientific or clinical test.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Personality Analysis. An educational project from Hilla, Iraq. For learning only, not a clinical or medical assessment.</p>
+      <p><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

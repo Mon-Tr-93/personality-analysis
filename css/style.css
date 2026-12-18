@@ -1,0 +1,66 @@
+/* Personality Analysis - shared stylesheet */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 1rem; line-height: 1.6; color: #1F1535; background: #FFFFFF; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: #5B2A9E; }
+a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid #1A4FA0; outline-offset: 2px; }
+.container { width: 100%; max-width: 75rem; margin: 0 auto; padding: 0 1rem; }
+.site-header { background: #3B2A6B; color: #FFFFFF; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 0.75rem 1rem; max-width: 75rem; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: #FFFFFF; text-decoration: none; font-weight: bold; font-size: 1.2rem; }
+.brand img { width: 2.5rem; height: 2.5rem; }
+.nav-toggle { display: none; background: #F1ECFA; color: #3B2A6B; border: 0; padding: 0.5rem 1rem; font-size: 1rem; border-radius: 0.3rem; cursor: pointer; }
+.site-nav ul { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; }
+.site-nav a { color: #FFFFFF; text-decoration: none; padding: 0.4rem 0; display: inline-block; border-bottom: 2px solid transparent; }
+.site-nav a:hover, .site-nav a.active { border-bottom-color: #F1ECFA; }
+.hero { background: #F1ECFA; padding: 3rem 0; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.hero h1 { font-size: 2.4rem; margin: 0 0 1rem; line-height: 1.2; }
+.btn { display: inline-block; background: #5B2A9E; color: #FFFFFF; padding: 0.75rem 1.5rem; border: 0; border-radius: 0.4rem; text-decoration: none; font-size: 1rem; cursor: pointer; }
+.btn:hover { background: #44207A; }
+.section { padding: 3rem 0; }
+.section h2 { margin-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.card { background: #FFFFFF; border: 1px solid #C9BDE3; border-radius: 0.5rem; overflow: hidden; }
+.card-body { padding: 1rem; }
+.card h3 { margin: 0 0 0.5rem; }
+.features { display: flex; gap: 1.5rem; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+.features li { flex: 1 1 14rem; background: #F1ECFA; padding: 1rem; border-radius: 0.5rem; }
+.page-title { background: #F1ECFA; padding: 2rem 0; }
+.page-title h1 { margin: 0; font-size: 2.2rem; }
+.two-col { display: flex; gap: 2rem; flex-wrap: wrap; align-items: flex-start; }
+.two-col > * { flex: 1 1 18rem; }
+table { border-collapse: collapse; width: 100%; max-width: 32rem; }
+th, td { border: 1px solid #C9BDE3; padding: 0.6rem 0.8rem; text-align: left; }
+th { background: #3B2A6B; color: #FFFFFF; }
+.form-row { margin-bottom: 1rem; }
+label { display: block; font-weight: bold; margin-bottom: 0.3rem; }
+input, textarea { width: 100%; padding: 0.7rem; border: 1px solid #5A5A5A; border-radius: 0.3rem; font-size: 1rem; font-family: inherit; }
+#form-status { margin-top: 1rem; font-weight: bold; min-height: 1.5rem; }
+.status-error { color: #A31515; }
+.status-ok { color: #0B6B2E; }
+.site-footer { background: #3B2A6B; color: #FFFFFF; padding: 2rem 0; text-align: center; }
+.site-footer a { color: #F1ECFA; }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 2rem; }
+}
+@media (max-width: 640px) {
+  .nav-toggle { display: inline-block; }
+  .site-nav { width: 100%; display: none; }
+  .site-nav.open { display: block; }
+  .site-nav ul { flex-direction: column; gap: 0.25rem; padding: 0.75rem 0; }
+  .cards { grid-template-columns: 1fr; }
+  .hero { padding: 2rem 0; min-height: 50vh; }
+  .hero h1 { font-size: 1.7rem; }
+}
+
+
+.quiz fieldset { border: 1px solid #C9BDE3; border-radius: 0.5rem; margin: 0 0 1rem; padding: 0.8rem 1rem; max-width: 36rem; }
+.quiz legend { font-weight: bold; padding: 0 0.4rem; }
+.opt { display: flex; align-items: center; gap: 0.5rem; margin: 0.3rem 0; }
+.opt input { width: auto; }
+.opt label { margin: 0; font-weight: normal; }
+#quiz-result { margin-top: 1rem; font-weight: bold; min-height: 1.5rem; }
+.note { font-size: 0.9rem; color: #44207A; }
